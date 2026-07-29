@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+body {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  /* justify-content: center; */
+  /* gap: 30px; */
+}
+
+#laptops {
+  margin-top: 40px;
+}
+
+#laptops .row {
+  justify-content: space-between;
+}
+
+.courseCard {
+  width: 370px;
+  padding: 10px;
+  background-color: #8f977a;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.courseCard .courseImg img {
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.courseCard .courseBody {
+  border: 1px solid blueviolet;
+  padding: 20px;
+}
+
+.courseCard .courseBody {
+  font-size: 15px;
+  color: rgb(29, 37, 37);
+}
+
+.courseBody p {
+  color: darkblue;
+}
+.courseBody a{
+  display: inline-block;
+  background-color: rgb(161, 99, 90);
+  color: black;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+h3 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+h5 {
+  text-align: center;
+}
+
+.price{
+display: block;
+  color: brown;
+  margin-right: 15px;
+}
+
+.price .prePrice{
+
+  color:blue;
+  font-size: 15px;
+  text-decoration: line-through;
+  margin-left: 5px;
+}
+
+.courseCard:hover {
+transform: translateY(-10px);
+cursor: pointer;
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
